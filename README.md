@@ -4,6 +4,10 @@
 
 *A pixel adventure that teaches how AI finds answers, one level at a time.*
 
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Friyakumari0%2FRag-quest&project-name=rag-quest&repository-name=rag-quest)
+
+**🎮 Play online:** [Play RAG Quest](https://rag-quest-theta.vercel.app/)
+
 In the kingdom of Pixelia, Orb the magic answer ball keeps making things up. With Pip the library owl, you fix it level by level, and learn **RAG (Retrieval-Augmented Generation)** along the way: the trick real AI apps use to answer from real sources instead of guessing.
 
 ## Play
@@ -55,3 +59,13 @@ rag-quest/
 ├── public/                game screens (HTML/CSS/JS, pixel art drawn in code)
 └── tests/test_quest.py    python3 -m unittest discover tests
 ```
+
+## Running Tests
+
+Run the automated test suite from the project root.
+
+```bash
+python3 -m unittest discover -s tests -v
+```
+
+No additional dependencies are required.
